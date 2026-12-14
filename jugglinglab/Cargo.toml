@@ -1,6 +1,7 @@
 [workspace]
 members = [
     "crates/juggling-core",
+    "crates/juggling-renderer",
     "crates/juggling-web",
     "crates/juggling-server",
 ]

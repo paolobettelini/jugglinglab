@@ -1,0 +1,14 @@
+[package]
+name = "juggling-renderer"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+juggling-core = { path = "../juggling-core" }
+js-sys.workspace = true
+wasm-bindgen.workspace = true
+web-sys = { workspace = true, features = [
+    "CanvasGradient", "CanvasRenderingContext2d", "CanvasWindingRule",
+    "Document", "DomRect", "Event", "HtmlAudioElement", "HtmlCanvasElement",
+    "HtmlImageElement", "Window",
+] }

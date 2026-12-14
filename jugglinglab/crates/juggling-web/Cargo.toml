@@ -13,6 +13,7 @@ color_quant.workspace = true
 gif.workspace = true
 js-sys.workspace = true
 juggling-core = { path = "../juggling-core" }
+juggling-renderer = { path = "../juggling-renderer" }
 leptos.workspace = true
 serde_json.workspace = true
 wasm-bindgen.workspace = true

@@ -1,6 +1,5 @@
 mod app;
-mod audio;
-mod canvas;
+use juggling_renderer::{audio, canvas};
 mod export;
 
 use leptos::{mount::mount_to_body, prelude::*};

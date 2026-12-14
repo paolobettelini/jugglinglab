@@ -1037,7 +1037,8 @@ fn emit_animation_audio(
     }
 }
 
-fn draw(
+/// Draw one frame without starting the application-wide playback timer.
+pub fn draw(
     canvas: &HtmlCanvasElement,
     ctx: &CanvasRenderingContext2d,
     spec: &AnimationSpec,
